@@ -7,9 +7,9 @@ void setup() {
 
 
     // Pin Numbers
-    hex::midPin =       9;
-    hex::bLeftPin =     10;
-    hex::bRightPin =    11;
+    hex::midPin =     9;
+    hex::bLeftPin =  10;
+    hex::bRightPin = 11;
     // Bind the servos
     hex::bind_servos();
     Serial.println("Servos bound...")
@@ -23,5 +23,7 @@ void setup() {
 }
 
 void loop() {
-
+    while (true) {
+        hex::step_forward();
+    }
 }

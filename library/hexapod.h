@@ -21,14 +21,14 @@ static int midPin, bLeftPin, bRightPin;
 // MIN turns the leg toward FRONT or LEFT
 // MAX turns the leg toward BACK or RIGHT
 // Middle joint ranges
-const int midMin = 65;
-const int midMax = 115;
+const int midMin =  65;
+const int midMax =  115;
 // Back Left joint ranges
-const int bLMin = 60;
-const int bLMax = 120;
+const int bLMin =   60;
+const int bLMax =   120;
 // Back Right joint ranges
-const int bRMin = 120;
-const int bRMax = 60;
+const int bRMin =   120;
+const int bRMax =   60;
 // Delay between movements
 const int stepDelay = 500;
 
