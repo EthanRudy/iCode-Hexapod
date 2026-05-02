@@ -16,6 +16,7 @@ void neutral() {
     BackRightLeg.write(90);
 }
 
+
 // Step Forward
 void step_forward() {
 // Tilt Body to the right
@@ -54,7 +55,7 @@ void step_left() {
     delay(stepDelay);
 
     MiddleLeg.write(90);
-    delay(midDelay);
+    delay(stepDelay);
 
     // Tilt Body to the Right
     // Left Leg is Up
@@ -63,7 +64,7 @@ void step_left() {
     delay(stepDelay);
     BackRightLeg.write(bRMax);
     BackLeftLeg.write(bLMax);
-    delay(midDelay);
+    delay(stepDelay);
 }
 
 // Step Right
